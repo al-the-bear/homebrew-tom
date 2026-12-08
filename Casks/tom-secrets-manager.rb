@@ -9,7 +9,7 @@ cask "tom-secrets-manager" do
   homepage "https://enterprise-flutter.dev"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "Tom Secrets Manager.app"
 end

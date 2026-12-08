@@ -9,7 +9,7 @@ cask "tom-secrets-tsm" do
   homepage "https://enterprise-flutter.dev"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   pkg "tom_secrets_tsm-#{version}-macos-arm64.pkg"
 
