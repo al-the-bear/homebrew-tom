@@ -5,6 +5,8 @@ secrets, on KDBX files kept locally or in private GitHub repositories. It is
 **in development**: its releases are pre-releases (version `0.x`).
 
 ```sh
+brew tap al-the-bear/tom
+brew trust al-the-bear/tom                                # once: Homebrew loads a tap's casks once trusted
 brew install --cask al-the-bear/tom/tom-secrets-manager   # the desktop app
 brew install --cask al-the-bear/tom/tom-secrets-tsm       # tsm and the service alone
 ```
