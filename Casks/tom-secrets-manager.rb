@@ -6,7 +6,7 @@ cask "tom-secrets-manager" do
   url "https://github.com/al-the-bear/tom_binaries/releases/download/tom_secrets_manager-v#{version}/tom_secrets_manager-#{version}-macos-arm64.dmg"
   name "Tom Secrets Manager"
   desc "Password manager and secrets service on KDBX files (in development)"
-  homepage "https://enterprise-flutter.dev"
+  homepage "https://enterprise-flutter.dev/"
 
   depends_on arch: :arm64
   depends_on macos: :monterey

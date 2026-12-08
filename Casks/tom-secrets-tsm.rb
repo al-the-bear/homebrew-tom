@@ -5,8 +5,8 @@ cask "tom-secrets-tsm" do
 
   url "https://github.com/al-the-bear/tom_binaries/releases/download/tom_secrets_manager-v#{version}/tom_secrets_tsm-#{version}-macos-arm64.pkg"
   name "Tom Secrets Manager tools"
-  desc "tsm and the secrets service without the desktop app (in development)"
-  homepage "https://enterprise-flutter.dev"
+  desc "Command-line tsm and the secrets service, without the app (in development)"
+  homepage "https://enterprise-flutter.dev/"
 
   depends_on arch: :arm64
   depends_on macos: :monterey
